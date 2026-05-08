@@ -9,7 +9,7 @@
   "coldBuildTimeMs": 7159,
   "warmBuildTimeMs": 7159,
   "buildOutputSize": 6479872,
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
   "nodeModulesSize": 587243520,
   "nodeModulesSizeProdOnly": 457175040,
@@ -18,23 +18,23 @@
   "minInstallTimeMs": 3414,
   "maxInstallTimeMs": 6993,
   "coldBuildTime": {
-    "avgMs": 6859.6,
-    "minMs": 6661,
-    "maxMs": 7538
+    "avgMs": 6839.4,
+    "minMs": 6721,
+    "maxMs": 7034
   },
   "warmBuildTime": {
-    "avgMs": 6703.6,
-    "minMs": 6675,
-    "maxMs": 6734
+    "avgMs": 6877.8,
+    "minMs": 6820,
+    "maxMs": 7003
   },
   "installTime": {
-    "avgMs": 3651.2,
-    "minMs": 3569,
-    "maxMs": 3904
+    "avgMs": 3556.2,
+    "minMs": 3349,
+    "maxMs": 3710
   },
   "order": 3,
   "duplicateDependencies": 12,
-  "depInstallSize": 530814093,
+  "depInstallSize": 530820653,
   "e18eMessages": [
     {
       "severity": "suggestion",

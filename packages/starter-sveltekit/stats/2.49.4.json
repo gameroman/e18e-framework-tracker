@@ -1,5 +1,5 @@
 {
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
   "frameworkVersion": "2.49.4",
   "avgInstallTimeMs": 2195,
@@ -11,24 +11,24 @@
   "warmBuildTimeMs": 3910,
   "buildOutputSize": 1347584,
   "coldBuildTime": {
-    "avgMs": 3666.8,
-    "minMs": 3541,
-    "maxMs": 4099
+    "avgMs": 3712.8,
+    "minMs": 3608,
+    "maxMs": 3970
   },
   "warmBuildTime": {
-    "avgMs": 3585,
-    "minMs": 3545,
-    "maxMs": 3634
+    "avgMs": 3636.4,
+    "minMs": 3593,
+    "maxMs": 3769
   },
   "installTime": {
-    "avgMs": 1790.4,
-    "minMs": 1683,
-    "maxMs": 1931
+    "avgMs": 1754.2,
+    "minMs": 1690,
+    "maxMs": 1844
   },
   "prodDependencies": 0,
   "devDependencies": 7,
   "duplicateDependencies": 1,
-  "depInstallSize": 57446453,
+  "depInstallSize": 57449073,
   "e18eMessages": [
     {
       "message": "[duplicate dependency] is-reference has 2 installed versions:\n1.2.1 via the following 1 package(s) @rollup/plugin-commonjs@28.0.9\n3.0.3 via the following 1 package(s) svelte@5.46.3\n💡 Suggestions\n- Consider upgrading consuming packages as this may resolve this duplicate version.\n",

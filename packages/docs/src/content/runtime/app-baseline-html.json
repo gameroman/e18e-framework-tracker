@@ -3,12 +3,12 @@
   "package": "app-baseline-html",
   "type": "ssr-app",
   "isFocused": false,
-  "ssrOpsPerSec": 766,
-  "ssrAvgLatencyMs": 1.315,
-  "ssrSamples": 7602,
+  "ssrOpsPerSec": 714,
+  "ssrAvgLatencyMs": 1.414,
+  "ssrSamples": 7074,
   "ssrBodySizeKb": 96.81,
   "ssrDuplicationFactor": 1,
   "order": 0,
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest"
 }

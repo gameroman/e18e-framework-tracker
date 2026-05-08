@@ -1,5 +1,5 @@
 {
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
   "frameworkVersion": "5.16.15",
   "avgInstallTimeMs": 2482.2,
@@ -11,24 +11,24 @@
   "warmBuildTimeMs": 2117,
   "buildOutputSize": 32768,
   "coldBuildTime": {
-    "avgMs": 2165.8,
-    "minMs": 2106,
-    "maxMs": 2290
+    "avgMs": 2130.4,
+    "minMs": 2068,
+    "maxMs": 2292
   },
   "warmBuildTime": {
-    "avgMs": 2157.6,
-    "minMs": 2125,
-    "maxMs": 2208
+    "avgMs": 2151.2,
+    "minMs": 2088,
+    "maxMs": 2344
   },
   "installTime": {
-    "avgMs": 2436.8,
-    "minMs": 2085,
-    "maxMs": 3707
+    "avgMs": 2027.2,
+    "minMs": 1886,
+    "maxMs": 2246
   },
   "prodDependencies": 1,
   "devDependencies": 2,
   "duplicateDependencies": 17,
-  "depInstallSize": 160770990,
+  "depInstallSize": 160775750,
   "e18eMessages": [
     {
       "message": "[duplicate dependency] chokidar has 2 installed versions:\n4.0.3 via the following 1 package(s) @astrojs/check@0.9.6\n5.0.0 via the following 1 package(s) unstorage@1.17.4\n💡 Suggestions\n- Consider upgrading consuming packages as this may resolve this duplicate version.\n",

@@ -9,32 +9,32 @@
   "coldBuildTimeMs": 6962,
   "warmBuildTimeMs": 6545,
   "buildOutputSize": 2576384,
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
-  "nodeModulesSize": 218955776,
+  "nodeModulesSize": 218951680,
   "nodeModulesSizeProdOnly": 218951680,
   "frameworkVersion": "4.2.2",
   "avgInstallTimeMs": 5070,
   "minInstallTimeMs": 4335,
   "maxInstallTimeMs": 7793,
   "coldBuildTime": {
-    "avgMs": 5694.4,
-    "minMs": 5612,
-    "maxMs": 5830
+    "avgMs": 5928.4,
+    "minMs": 5800,
+    "maxMs": 6236
   },
   "warmBuildTime": {
-    "avgMs": 5661.4,
-    "minMs": 5601,
-    "maxMs": 5759
+    "avgMs": 5863.6,
+    "minMs": 5824,
+    "maxMs": 5914
   },
   "installTime": {
-    "avgMs": 4028.4,
-    "minMs": 3763,
-    "maxMs": 4474
+    "avgMs": 3859,
+    "minMs": 3607,
+    "maxMs": 4730
   },
   "order": 4,
   "duplicateDependencies": 63,
-  "depInstallSize": 169536053,
+  "depInstallSize": 169553253,
   "e18eMessages": [
     {
       "message": "[duplicate dependency] js-tokens has 2 installed versions:\n4.0.0 via the following 1 package(s) @babel/code-frame@7.29.0\n9.0.1 via the following 1 package(s) strip-literal@3.1.0\n💡 Suggestions\n- Consider upgrading consuming packages as this may resolve this duplicate version.\n",

@@ -1,5 +1,5 @@
 {
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
   "frameworkVersion": "7.10.1",
   "avgInstallTimeMs": 1983.2,
@@ -11,24 +11,24 @@
   "warmBuildTimeMs": 2746,
   "buildOutputSize": 397312,
   "coldBuildTime": {
-    "avgMs": 2850.8,
-    "minMs": 2796,
-    "maxMs": 2986
-  },
-  "warmBuildTime": {
-    "avgMs": 2830.4,
-    "minMs": 2768,
+    "avgMs": 2823.2,
+    "minMs": 2703,
     "maxMs": 3023
   },
+  "warmBuildTime": {
+    "avgMs": 2757.8,
+    "minMs": 2721,
+    "maxMs": 2807
+  },
   "installTime": {
-    "avgMs": 1512.8,
-    "minMs": 1396,
-    "maxMs": 1722
+    "avgMs": 1467,
+    "minMs": 1430,
+    "maxMs": 1521
   },
   "prodDependencies": 6,
   "devDependencies": 8,
   "duplicateDependencies": 9,
-  "depInstallSize": 96087940,
+  "depInstallSize": 96091860,
   "e18eMessages": [
     {
       "message": "[duplicate dependency] debug has 2 installed versions:\n4.4.3 via the following 4 package(s) @babel/traverse@7.29.0, @babel/core@7.29.0, vite-node@3.2.4, vite-tsconfig-paths@5.1.4\n2.6.9 via the following 6 package(s) body-parser@1.20.4, express@4.22.1, finalhandler@1.3.2, send@0.19.2, compression@1.8.1, morgan@1.10.1\n💡 Suggestions\n- Consider standardizing on version 2.6.9 as this version is the most commonly used.\n- Consider upgrading consuming packages as this may resolve this duplicate version.\n",

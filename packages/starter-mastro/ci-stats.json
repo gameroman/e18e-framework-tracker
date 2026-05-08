@@ -1,29 +1,29 @@
 {
-  "timingMeasuredAt": "2026-05-02T10:28:11.240Z",
+  "timingMeasuredAt": "2026-05-08T23:03:01.543Z",
   "runner": "ubuntu-latest",
   "frameworkVersion": "unknown",
   "installTime": {
-    "avgMs": 728.8,
-    "minMs": 710,
-    "maxMs": 756
+    "avgMs": 705.4,
+    "minMs": 683,
+    "maxMs": 758
   },
   "nodeModulesSize": 30572544,
   "nodeModulesSizeProdOnly": 3522560,
   "coldBuildTime": {
-    "avgMs": 418.2,
-    "minMs": 415,
-    "maxMs": 421
+    "avgMs": 449.2,
+    "minMs": 442,
+    "maxMs": 471
   },
   "warmBuildTime": {
-    "avgMs": 422.6,
-    "minMs": 412,
-    "maxMs": 437
+    "avgMs": 447,
+    "minMs": 437,
+    "maxMs": 474
   },
   "buildOutputSize": 12288,
   "prodDependencies": 2,
   "devDependencies": 2,
   "duplicateDependencies": 0,
-  "depInstallSize": 28724757,
+  "depInstallSize": 28724917,
   "e18eMessages": [],
   "vendoredCoreJsSize": 0,
   "vendoredCoreJsUnnecessaryModules": []
